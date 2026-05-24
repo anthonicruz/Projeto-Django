@@ -1,0 +1,30 @@
+{% extends "forum/base.html" %}
+
+{% block content %}
+
+<h2>Criar nova pergunta</h2>
+
+<form method="post">
+
+    {% csrf_token %}
+
+    <label>Título:</label>
+    <br>
+    <input type="text" name="titulo" required>
+    <br><br>
+
+    <label>Descrição:</label>
+    <br>
+    <textarea name="detalhe" rows="5" cols="50"></textarea>
+    <br><br>
+
+    <label>O que você tentou?</label>
+    <br>
+    <textarea name="tentativa" rows="5" cols="50"></textarea>
+    <br><br>
+
+    <input type="submit" value="Enviar pergunta">
+
+</form>
+
+{% endblock %}

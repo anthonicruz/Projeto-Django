@@ -1,0 +1,24 @@
+{% extends "forum/base.html" %}
+
+{% block content %}
+
+<h2>Responder pergunta</h2>
+
+<h3>{{ pergunta.titulo }}</h3>
+
+<form method="post">
+
+    {% csrf_token %}
+
+    <label>Sua resposta:</label>
+    <br>
+
+    <textarea name="texto" rows="6" cols="50"></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Enviar resposta">
+
+</form>
+
+{% endblock %}
